@@ -1,0 +1,20 @@
+.container{
+ 
+    margin: 30px;
+    padding: 50px;
+    background-color: rgba(0, 255, 255, 0.758);
+    border-radius: 30px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 25px;
+    color: black;
+    transition: opacity .5s ease-out;
+
+}
+
+a:hover{
+    opacity: .5;
+}
