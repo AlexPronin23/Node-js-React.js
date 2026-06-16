@@ -13,6 +13,7 @@ app.use(cors({
 }))
 
 app.use('/api/blog', ArticleRouter)
+app.use('/api/createArticle',ArticleRouter)
 
 app.listen(PORT, () => {
     console.log(`Сервер слушает ${PORT} порт`)

@@ -1,5 +1,5 @@
 const db = require('mysql2')
-// require('dotenv').config({path: '../.env'})
+require('dotenv').config({path: '../.env'})
 
 const pool = db.createPool({
     connectionLimit:5,

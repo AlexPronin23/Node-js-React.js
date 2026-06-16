@@ -7,6 +7,7 @@ import About from './components/About'
 import Blog from './components/Blog'
 import BlogList from './components/BlogList'
 import CreateArticle from './components/CreateArticle'
+import Article from './components/Article'
 
 function App() {
   return (
@@ -33,6 +34,8 @@ function App() {
       <Route path='/blog' element={<Blog/>}>
 
         <Route index element={<BlogList/>}/>
+
+        <Route path='/blog/:id' element={<Article/>}/>
 
       </Route>
 
